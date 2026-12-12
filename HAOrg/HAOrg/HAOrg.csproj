@@ -8,6 +8,6 @@
     <PackageReference Include="SGrottel.ConProgBar.CSharp" Version="1.0.0" />
     <PackageReference Include="SGrottel.FindExecutable" Version="1.0.2" />
     <PackageReference Include="System.CommandLine" Version="3.0.0" />
-    <PackageReference Include="System.Drawing.Common" Version="11.0.0" />
+    <PackageReference Include="System.Drawing.Common" Version="11.0.1" />
   </ItemGroup>
 </Project>
